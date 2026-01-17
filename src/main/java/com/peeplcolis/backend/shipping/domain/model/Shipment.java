@@ -34,13 +34,12 @@ public class Shipment {
 
             //On définit l'état de déparrt de notre object
             UUID id = UUID.randomUUID();
-            String trackingNumber = null;
             ShipmentStatus status = ShipmentStatus.DRAFT;
             LocalDateTime createdAt = LocalDateTime.now();
 
             return new Shipment(
                     id,
-                    trackingNumber,
+                    null,
                     status,
                     parcel,
                     sendingPoint,
